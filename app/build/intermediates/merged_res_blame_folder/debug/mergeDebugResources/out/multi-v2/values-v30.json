@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.hastakala.shop.app-mergeDebugResources-51:/values-v30/values-v30.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\sid81\\.gradle\\caches\\8.9\\transforms\\7d4a29eb0e560e33d9415e583b154880\\transformed\\material3-release\\res\\values-v30\\values-v30.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "72",
+                        "endOffsets": "123"
+                    }
+                }
+            ]
+        }
+    ]
+}
