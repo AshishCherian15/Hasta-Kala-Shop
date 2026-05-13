@@ -1,7 +1,75 @@
 <?xml version="1.0" encoding="utf-8"?>
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
-    android:width="108dp" android:height="108dp"
-    android:viewportWidth="108" android:viewportHeight="108">
-    <path android:fillColor="#B8552E"
-        android:pathData="M54,30 L74,78 L34,78 Z"/>
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Upright hand silhouette -->
+    <path
+        android:fillColor="#101010"
+        android:pathData="M28,72 C26,63 28,54 35,50 L35,31 C35,28 37,26 40,26 C43,26 45,28 45,31 L45,47 L48,47 L48,26 C48,23 50,21 53,21 C56,21 58,23 58,26 L58,47 L61,47 L61,29 C61,26 63,24 66,24 C69,24 71,26 71,29 L71,50 L74,50 L74,36 C74,33 76,31 79,31 C82,31 84,33 84,36 L84,58 C84,70 76,80 64,83 L50,86 C39,88 31,83 28,72 Z" />
+
+    <!-- Scissors -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#F7F7F7"
+        android:strokeLineCap="round"
+        android:strokeWidth="1.6"
+        android:pathData="M45,59 L58,69 M45,69 L58,59" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#F7F7F7"
+        android:strokeWidth="1.4"
+        android:pathData="M42,62 m-2.4,0 a2.4,2.4 0 1,0 4.8,0 a2.4,2.4 0 1,0 -4.8,0" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#F7F7F7"
+        android:strokeWidth="1.4"
+        android:pathData="M42,66 m-2.4,0 a2.4,2.4 0 1,0 4.8,0 a2.4,2.4 0 1,0 -4.8,0" />
+
+    <!-- Spool + thread -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#F7F7F7"
+        android:strokeWidth="1.6"
+        android:pathData="M63,57 L70,57 L70,66 L63,66 Z" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#F7F7F7"
+        android:strokeWidth="1.2"
+        android:pathData="M61,58 L72,58 M61,65 L72,65 M66.5,57 L66.5,66" />
+
+    <!-- Needle -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#F7F7F7"
+        android:strokeLineCap="round"
+        android:strokeWidth="1.3"
+        android:pathData="M57,74 L70,79" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#F7F7F7"
+        android:strokeWidth="1.0"
+        android:pathData="M56,73 m-1,0 a1,1 0 1,0 2,0 a1,1 0 1,0 -2,0" />
+
+    <!-- Buttons -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#F7F7F7"
+        android:strokeWidth="1.2"
+        android:pathData="M52,63 m-2.2,0 a2.2,2.2 0 1,0 4.4,0 a2.2,2.2 0 1,0 -4.4,0" />
+    <path
+        android:fillColor="#F7F7F7"
+        android:pathData="M51.3,62.3 L52.0,62.3 L52.0,63.0 L51.3,63.0 Z M52.7,62.3 L53.4,62.3 L53.4,63.0 L52.7,63.0 Z M51.3,63.7 L52.0,63.7 L52.0,64.4 L51.3,64.4 Z M52.7,63.7 L53.4,63.7 L53.4,64.4 L52.7,64.4 Z" />
+
+    <!-- Flower -->
+    <path
+        android:fillColor="#F7F7F7"
+        android:pathData="M74,70 m-1.6,0 a1.6,1.6 0 1,0 3.2,0 a1.6,1.6 0 1,0 -3.2,0 M72.6,68.5 m-1,0 a1,1 0 1,0 2,0 a1,1 0 1,0 -2,0 M75.4,68.5 m-1,0 a1,1 0 1,0 2,0 a1,1 0 1,0 -2,0 M72.6,71.5 m-1,0 a1,1 0 1,0 2,0 a1,1 0 1,0 -2,0 M75.4,71.5 m-1,0 a1,1 0 1,0 2,0 a1,1 0 1,0 -2,0" />
+
+    <!-- Wordmark-inspired bars to echo HASTA KALA SHOP layout -->
+    <path
+        android:fillColor="#111111"
+        android:pathData="M20,91 L88,91 L88,93 L20,93 Z M40,95 L68,95 L68,96.8 L40,96.8 Z M12,95.7 L34,95.7 L34,96.8 L12,96.8 Z M74,95.7 L96,95.7 L96,96.8 L74,96.8 Z" />
 </vector>
